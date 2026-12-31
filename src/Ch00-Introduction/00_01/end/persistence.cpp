@@ -19,11 +19,6 @@ public:
   {
     std::cout << "Deleting data locally: " << data << std::endl;
   }
-
-  void test(void)
-  {
-    std::cout << "tested" << std::endl;
-  }
 };
 
 class CloudStorage : public PersistenceManager
